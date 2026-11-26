@@ -14,8 +14,8 @@
 
 | | |
 |---|---|
-| **Name** |Kartik Kumar|
-| **Roll No.** | 2301730205 |
+| **Name** |Ujjwal Sharma|
+| **Roll No.** | 2301730197 |
 | **Course / Subject** |B.Tech CSE AIML (Section - 3) |
 | **Institution** |K.R Mangalam University |
 | **Submission date** |21-08-2026 |
